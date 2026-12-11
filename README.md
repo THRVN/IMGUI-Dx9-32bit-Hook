@@ -6,5 +6,5 @@ This project serves as a base project for any 32bit application running dx9.
 - VK_INSERT opens and closes the menu.
 - VK_END Panic unloads the menu.
 
-
+##toolset for Visual Studio ~xxxx~
 <3
